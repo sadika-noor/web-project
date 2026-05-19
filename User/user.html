@@ -4,298 +4,210 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>User Dashboard</title>
-
+    <title>John Doe's Dashboard | EcoLoop</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
     <link rel="stylesheet" href="user.css">
 </head>
 
 <body>
-
-
-    <nav class="navbar">
-
-        <div class="logo">
-            <i class="fa-regular fa-user"></i>
-            <h1>User Dashboard</h1>
-        </div>
-
-        <div class="nav-right">
-
-            <div class="points-box">
-                <i class="fa-solid fa-award"></i>
-                <span>150 Points</span>
-            </div>
-
-            <p class="welcome-text">
-                Welcome, John Doe
-            </p>
-
-            <button class="logout-btn" id="btn-logut">
-                <i class="fa-solid fa-arrow-right-from-bracket"></i>
-                Logout
+    <header class="dashboard-header">
+        <div class="header-left">
+            <button class="menu-toggle" type="button" aria-label="Toggle dashboard menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
             </button>
-
+            <a href="../index.html" class="brand">
+                <span class="logo-mark">
+                    <i class="fa-solid fa-recycle"></i>
+                </span>
+                <span class="brand-copy">
+                    <span class="brand-name">EcoLoop</span>
+                    <span class="brand-tagline">Giving electronics a second life</span>
+                </span>
+            </a>
+            <div class="dashboard-title">
+                <span>User Dashboard</span>
+                <h1>John Doe's Dashboard</h1>
+            </div>
         </div>
 
-    </nav>
+        <div class="header-right">
+            <div class="points-pill">
+                <i class="fa-solid fa-award"></i>
+                <span>320 EcoPoints</span>
+            </div>
+            <div class="profile-chip" aria-label="User profile">
+                <span class="avatar">JD</span>
+                <div>
+                    <strong>John Doe</strong>
+                    <small>Silver Recycler</small>
+                </div>
+            </div>
+        </div>
+    </header>
 
-
-
-    <div class="main-container">
-
-
-
-        <aside class="sidebar">
-
-            <div class="menu-item active" id="requestBtn">
-                <i class="fa-solid fa-list"></i>
-                <span>My Pickup Requests</span>
+    <div class="dashboard-shell">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-profile">
+                <span class="profile-avatar">JD</span>
+                <div>
+                    <strong>John Doe</strong>
+                    <p>Silver Recycler</p>
+                </div>
             </div>
 
-            <div class="menu-item" id="historyBtn">
-                <i class="fa-solid fa-clock-rotate-left"></i>
-                <span>History</span>
-            </div>
+            <nav class="side-menu" aria-label="Dashboard navigation">
+                <a class="menu-item active" href="user.html">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <span>Overview</span>
+                </a>
+                <a class="menu-item" href="profile.html">
+                    <i class="fa-solid fa-user-gear"></i>
+                    <span>Profile Settings</span>
+                </a>
+                <a class="menu-item" href="pickup.html">
+                    <i class="fa-solid fa-plus"></i>
+                    <span>New Pickup Request</span>
+                </a>
+                <a class="menu-item" href="requests.html">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>My Requests</span>
+                </a>
+                <a class="menu-item" href="rewards.html">
+                    <i class="fa-solid fa-gift"></i>
+                    <span>Redeem Points</span>
+                </a>
+                <a class="menu-item" href="history.html">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <span>Recycling History</span>
+                </a>
+                <a class="menu-item" href="collector-request.html">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <span>Become a Collector</span>
+                </a>
+                <a class="menu-item" href="awareness-tips.html">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>Awareness Tips</span>
+                </a>
+            </nav>
 
+            <button class="menu-item logout-menu" type="button" id="btn-logut">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span>Logout</span>
+            </button>
         </aside>
 
-
-
         <main class="content">
-
-
-
-            <div class="status">
-
-                <div class="box">
-
-                    <div class="u-level">
-
-                        <div class="fflevel">
-                            Total Requests
-                        </div>
-
-                        <div class="fficon">
-                            <i class="fa-solid fa-kaaba"></i>
-                        </div>
-
-                    </div>
-
-                    <div class="d-level">
-                        2
-                    </div>
-
+            <section class="overview-header">
+                <div>
+                    <span class="eyebrow">Dashboard Overview</span>
+                    <h2>Welcome back, John.</h2>
+                    <p>Here is a quick look at your EcoLoop activity, pickup status, and rewards progress.</p>
                 </div>
-
-                <div class="box">
-
-                    <div class="u-level">
-
-                        <div class="fflevel">
-                            Completed
-                        </div>
-
-                        <div class="fficon">
-                            <i class="fa-regular fa-circle-check"></i>
-                        </div>
-
-                    </div>
-
-                    <div class="d-level">
-                        0
-                    </div>
-
-                </div>
-
-                <div class="box">
-
-                    <div class="u-level">
-
-                        <div class="fflevel">
-                            Pending
-                        </div>
-
-                        <div class="fficon">
-                            <i class="fa-regular fa-clock"></i>
-                        </div>
-
-                    </div>
-
-                    <div class="d-level">
-                        1
-                    </div>
-
-                </div>
-
-                <div class="box">
-
-                    <div class="u-level">
-
-                        <div class="fflevel">
-                            Reward Points
-                        </div>
-
-                        <div class="fficon">
-                            <i class="fa-regular fa-bookmark"></i>
-                        </div>
-
-                    </div>
-
-                    <div class="d-level">
-                        150
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <div class="request-btn-box">
-
-                <button class="new-request-btn">
+                <!-- <a class="small-btn" id="dashboardPickupShortcut" href="pickup.html">
                     <i class="fa-solid fa-plus"></i>
-                    New Request
-                </button>
-
-            </div>
-
-
-
-            <section class="approval-card" id="requestSection">
-
-                <h1 class="title">
-                    My Pickup Requests
-                </h1>
-
-                <p class="subtitle">
-                    Track your e-waste collection requests
-                </p>
-
-                <table>
-
-                    <thead>
-
-                        <tr>
-                            <th>Request ID</th>
-                            <th>Category</th>
-                            <th>Quantity</th>
-                            <th>Status</th>
-                            <th>Scheduled</th>
-                            <th>Collector</th>
-                            <th>Points</th>
-                        </tr>
-
-                    </thead>
-
-                    <tbody>
-
-                        <tr>
-
-                            <td>#pr1</td>
-                            <td>Laptop</td>
-                            <td>2</td>
-
-                            <td>
-                                <span class="user-status approved">
-                                    assigned
-                                </span>
-                            </td>
-
-                            <td>25/03/2025</td>
-
-                            <td>
-                                David Brown
-                            </td>
-
-                            <td>
-                                <span class="point-tag">
-                                    +50
-                                </span>
-                            </td>
-
-                        </tr>
-
-                        <tr>
-
-                            <td>#pr3</td>
-                            <td>Battery</td>
-                            <td>10</td>
-
-                            <td>
-                                <span class="user-status pending">
-                                    pending
-                                </span>
-                            </td>
-
-                            <td>-</td>
-
-                            <td>
-                                -
-                            </td>
-
-                            <td>
-                                <span class="point-tag">
-                                    +30
-                                </span>
-                            </td>
-
-                        </tr>
-
-                    </tbody>
-
-                </table>
-
+                    Submit Pickup Request
+                </a> -->
             </section>
 
+            <section class="summary-grid" aria-label="Dashboard summary">
+                <article class="summary-card">
+                    <div class="summary-icon green">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <span>EcoPoints</span>
+                    <strong>320</strong>
+                    <p>320 points available for rewards</p>
+                </article>
 
+                <article class="summary-card">
+                    <div class="summary-icon blue">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                    </div>
+                    <span>Total Requests</span>
+                    <strong>12</strong>
+                    <p>2 requests currently open</p>
+                </article>
 
-            <section class="approval-card hidden" id="historySection">
+                <article class="summary-card">
+                    <div class="summary-icon yellow">
+                        <i class="fa-solid fa-truck"></i>
+                    </div>
+                    <span>Active Pickup</span>
+                    <strong>Assigned</strong>
+                    <p>Collector arriving Mar 25</p>
+                </article>
 
-                <h1 class="title">
-                    Pickup History
-                </h1>
-
-                <p class="subtitle">
-                    View your completed pickups and total recycling contributions
-                </p>
-
-                <table>
-
-                    <thead>
-
-                        <tr>
-                            <th>Request ID</th>
-                            <th>Category</th>
-                            <th>Quantity</th>
-                            <th>Completed Date</th>
-                            <th>Collector</th>
-                            <th>Points Earned</th>
-                        </tr>
-
-                    </thead>
-
-                </table>
-
-                <div class="empty-history">
-                    No completed pickups yet. Start recycling to build your history!
-                </div>
-
+                <article class="summary-card">
+                    <div class="summary-icon dark">
+                        <i class="fa-solid fa-gift"></i>
+                    </div>
+                    <span>Rewards</span>
+                    <strong>3</strong>
+                    <p>Available to redeem soon</p>
+                </article>
             </section>
 
+            <section class="overview-grid">
+                <article class="dashboard-card reward-strip">
+                    <div>
+                        <span class="eyebrow">Reward Progress</span>
+                        <h3>Gift Card is ready to redeem with your EcoPoints</h3>
+                    </div>
+                    <div class="progress-area">
+                        <span>64%</span>
+                        <div class="progress-track">
+                            <div class="progress-fill"></div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dashboard-card activity-card">
+                    <div class="section-heading">
+                        <span class="eyebrow dark">Recent Activity</span>
+                        <h3>Latest updates</h3>
+                    </div>
+
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <span class="activity-dot green"></span>
+                            <div>
+                                <strong>Pickup completed</strong>
+                                <p>Battery request U-103 was marked complete.</p>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <span class="activity-dot yellow"></span>
+                            <div>
+                                <strong>Points earned</strong>
+                                <p>You earned 50 EcoPoints for verified recycling.</p>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <span class="activity-dot blue"></span>
+                            <div>
+                                <strong>Request approved</strong>
+                                <p>Mobile phones request U-101 is waiting for scheduling.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dashboard-card tip-card compact-tip">
+                    <div class="tip-icon">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+                    <div>
+                        <span class="eyebrow">Awareness Tip</span>
+                        <h3>Separate batteries before pickup.</h3>
+                        <p>Taping battery terminals helps collectors handle e-waste safely.</p>
+                    </div>
+                </article>
+            </section>
         </main>
-
     </div>
 
-
-    <button class="chat-btn">
-        <i class="fa-regular fa-comment"></i>
-    </button>
-
-
+    <div class="user-toast" id="userToast"></div>
     <script src="user.js"></script>
-
 </body>
 
 </html>

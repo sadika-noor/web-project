@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-Waste Manager</title>
+    <title>EcoLoop | E-Waste Management System</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -12,283 +12,204 @@
 </head>
 
 <body>
+    <header class="site-header">
+        <nav class="nav-bar" aria-label="Primary navigation">
+            <a href="index.html" class="brand">
+                <span class="logo-mark">
+                    <img src="logo.png" alt="EcoLoop logo" id="nav-logo">
+                </span>
+                <span class="brand-copy">
+                    <span class="brand-name">EcoLoop</span>
+                    <span class="brand-tagline">Giving electronics a second life</span>
+                </span>
+            </a>
 
-
-
-
-
-    <header>
-        <div class="nav-bar">
-
-
-
-            <div class="web-name">
-                <a href="#" class="web-name">
-                    <img src="logo.png" alt="Logo" id="nav-logo">
-                    <h3>E-Waste Manager</h3>
-                </a>
-            </div>
-
-
+            <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
 
             <div class="button-section">
-                <div>
-                    <a href="index.html" id="a-color">
-                        Home
-                    </a>
-                </div>
-                <div>
-                    <a href="Awareness/awareness.html" id="a-color">
-                        Awareness
-                    </a>
-                </div>
-                <div>
-                    <a href="Categories-rCenter/categories.html" id="a-color">
-                        Categories
-                    </a>
-                </div>
-                <div>
-                    <a href="Contact/contact.html" id="a-color">
-                        Contact
-                    </a>
-                </div>
-                <div>
-                    <a href="Login-SignUp/login.html" id="a-color">
-                        Login
-                    </a>
-                </div>
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="Categories-rCenter/categories.html" class="nav-link">Categories</a>
+                <a href="Contact/contact.html" class="nav-link">Contact</a>
+                <a href="Login-SignUp/login.html" class="nav-link nav-cta">Login</a>
             </div>
-
-
-
-        </div>
+        </nav>
     </header>
 
-
-
-
-
-
-
-
-
-
-
     <main class="main-contain">
+        <section class="hero-carousel" aria-label="E-waste awareness highlights">
+            <div class="slides">
+                <article class="slide active" style="background-image: url('banner1.jpg');">
+                    <div class="slide-content">
+                        <span class="eyebrow">Responsible Recycling</span>
+                        <h1>Giving electronics a second life.</h1>
+                        <p>Submit e-waste pickup requests, reduce hazardous landfill waste, and help recover valuable
+                            materials safely with EcoLoop.</p>
+                        <a href="Awareness/awareness.html" class="read-more">Read More</a>
+                    </div>
+                </article>
 
+                <article class="slide" style="background-image: url('banner2.jpg');">
+                    <div class="slide-content">
+                        <span class="eyebrow">Secure Collection</span>
+                        <h1>Verified collectors handle every pickup with care.</h1>
+                        <p>Connect users, collectors, and recycling centers through a trusted workflow built for
+                            accountability.</p>
+                        <a href="Awareness/awareness.html" class="read-more">Read More</a>
+                    </div>
+                </article>
 
-
-        <div class="banner">
-            <div class="slider">
-                <img id="banner" src="banner1.jpg">
+                <article class="slide" style="background-image: url('banner3.jpg');">
+                    <div class="slide-content">
+                        <span class="eyebrow">Impact You Can Track</span>
+                        <h1>Make every device count toward a greener city.</h1>
+                        <p>Track recycling activity, support certified centers, and encourage your community to dispose
+                            of electronics responsibly.</p>
+                        <a href="Awareness/awareness.html" class="read-more">Read More</a>
+                    </div>
+                </article>
             </div>
-        </div>
 
+            <button class="carousel-control prev" type="button" aria-label="Previous slide">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="carousel-control next" type="button" aria-label="Next slide">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
 
+            <div class="carousel-dots" aria-label="Choose carousel slide">
+                <button class="dot active" type="button" aria-label="Show slide 1"></button>
+                <button class="dot" type="button" aria-label="Show slide 2"></button>
+                <button class="dot" type="button" aria-label="Show slide 3"></button>
+            </div>
+        </section>
 
-        <div class="overview">
+        <section class="overview" aria-label="Platform impact">
+            <div class="overview-single-status">
+                <h3 class="status-number">4,567 kg</h3>
+                <p class="status-label">Total Recycled</p>
+            </div>
 
-            <div class="overview-single-staus">
-                <div>
-                    <h3 id="single-staus-number">4567 kg</h3>
+            <div class="overview-single-status">
+                <h3 class="status-number">1,234</h3>
+                <p class="status-label">Active Users</p>
+            </div>
+
+            <div class="overview-single-status">
+                <h3 class="status-number">45</h3>
+                <p class="status-label">Recycling Centers</p>
+            </div>
+
+            <div class="overview-single-status">
+                <h3 class="status-number">96%</h3>
+                <p class="status-label">Safe Disposal Rate</p>
+            </div>
+
+            <div class="overview-single-status">
+                <h3 class="status-number">2,890 kg</h3>
+                <p class="status-label">CO2 Saved</p>
+            </div>
+        </section>
+
+        <section class="features-section">
+            <div class="section-heading">
+                <span class="section-kicker">Why EcoLoop?</span>
+                <h2>A colorful, connected way to recycle electronics responsibly.</h2>
+            </div>
+
+            <div class="feature-boxs">
+                <div class="feature-box">
+                    <i class="fa-solid fa-recycle feature-box-icon"></i>
+                    <h3 class="feature-box-title">Easy E-Waste Collection</h3>
+                    <p class="feature-box-copy">Schedule doorstep pickup for your electronic waste with just a few
+                        clicks.</p>
                 </div>
-                <div id="single-staus-level">
-                    Total Recycled
+
+                <div class="feature-box">
+                    <i class="fa-solid fa-truck feature-box-icon"></i>
+                    <h3 class="feature-box-title">Verified Collectors</h3>
+                    <p class="feature-box-copy">Certified collectors ensure safe and secure pickup of your e-waste.</p>
+                </div>
+
+                <div class="feature-box">
+                    <i class="fa-solid fa-award feature-box-icon"></i>
+                    <h3 class="feature-box-title">Earn Reward Points</h3>
+                    <p class="feature-box-copy">Get rewarded for every responsible recycling contribution you make.</p>
+                </div>
+
+                <div class="feature-box">
+                    <i class="fa-solid fa-shield-halved feature-box-icon"></i>
+                    <h3 class="feature-box-title">Safe Disposal</h3>
+                    <p class="feature-box-copy">Recycling centers handle your e-waste responsibly and professionally.</p>
+                </div>
+
+                <div class="feature-box">
+                    <i class="fa-solid fa-chart-column feature-box-icon"></i>
+                    <h3 class="feature-box-title">Track Your Impact</h3>
+                    <p class="feature-box-copy">Monitor your recycling history and environmental contribution.</p>
+                </div>
+
+                <div class="feature-box">
+                    <i class="fa-solid fa-users feature-box-icon"></i>
+                    <h3 class="feature-box-title">Community Driven</h3>
+                    <p class="feature-box-copy">Join thousands of users contributing to a cleaner environment.</p>
                 </div>
             </div>
+        </section>
 
-
-
-            <div class="overview-single-staus">
-                <div>
-                    <h3 id="single-staus-number">1234</h3>
-                </div>
-                <div id="single-staus-level">
-                    Active Users
-                </div>
-            </div>
-
-
-            <div class="overview-single-staus">
-                <div>
-                    <h3 id="single-staus-number">45</h3>
-                </div>
-                <div id="single-staus-level">
-                    Recycling Centers
-                </div>
-            </div>
-
-
-
-            <div class="overview-single-staus">
-                <div>
-                    <h3 id="single-staus-number">4567</h3>
-                </div>
-                <div id="single-staus-level">
-                    Total Recycled
-                </div>
-            </div>
-
-            <div class="overview-single-staus">
-                <div>
-                    <h3 id="single-staus-number">2,890 kg</h3>
-                </div>
-                <div id="single-staus-level">
-                    CO₂ Saved
-                </div>
-            </div>
-
-        </div>
-
-
-
-        <div class="feature-level">
-            <h2 id="feature-level-text">Why Choose Us?</h2>
-        </div>
-
-
-        <div class="feature-boxs">
-
-            <div class="feature-box">
-                <i class="fa-solid fa-recycle" id="feature-box-icon"></i>
-                <p id="feature-box-level">Easy E-Waste Collection</p>
-                <p id="feature-box-level" class="feature-box-level-l2">Schedule doorstep pickup for your electronic
-                    waste with just a few
-                    clicks.
-                </p>
-            </div>
-
-            <div class="feature-box">
-                <i class="fa-regular fa-truck" id="feature-box-icon"></i>
-                <p id="feature-box-level">Verified Collectors</p>
-                <p id="feature-box-level" class="feature-box-level-l2">Our certified collectors ensure safe and secure
-                    pickup of your e-waste.
-                </p>
-            </div>
-
-            <div class="feature-box">
-                <i class="fa-solid fa-award" id="feature-box-icon"></i>
-                <p id="feature-box-level">Earn Reward Points</p>
-                <p id="feature-box-level" class="feature-box-level-l2">Get rewarded for every recycling contribution you
-                    make.
-                </p>
-            </div>
-
-            <div class="feature-box">
-                <i class="fa-solid fa-shield-halved" id="feature-box-icon"></i>
-                <p id="feature-box-level">Safe Disposal</p>
-                <p id="feature-box-level" class="feature-box-level-l2">Certified recycling centers handle your e-waste
-                    responsibly.
-                </p>
-            </div>
-
-            <div class="feature-box">
-                <i class="fa-solid fa-chart-column" id="feature-box-icon"></i>
-                <p id="feature-box-level">Track Your Impact</p>
-                <p id="feature-box-level" class="feature-box-level-l2">Monitor your recycling history and environmental
-                    contribution.
-                </p>
-            </div>
-
-            <div class="feature-box">
-                <i class="fa-solid fa-users" id="feature-box-icon"></i>
-                <p id="feature-box-level">Community Driven</p>
-                <p id="feature-box-level" class="feature-box-level-l2">Join thousands of users contributing to a cleaner
-                    environment.
-                </p>
-            </div>
-
-        </div>
-
-
-
-        <div class="work-guide">
-
-            <div class="feature-level">
-                <h2 id="feature-level-text">How It Works</h2>
+        <section class="work-guide">
+            <div class="section-heading">
+                <span class="section-kicker">How It Works</span>
+                <h2>From pickup request to recycling center in four easy steps.</h2>
             </div>
 
             <div class="work-guide-boxs">
                 <div class="work-guide-box">
-                    <div id="step">1</div>
-                    <div id="work">Sign Up</div>
-                    <div id="direction">Create your account and get verified</div>
+                    <div class="step">1</div>
+                    <h3 class="work">Sign Up</h3>
+                    <p class="direction">Create your account and get verified.</p>
                 </div>
-
 
                 <div class="work-guide-box">
-                    <div id="step">2</div>
-                    <div id="work">Schedule Pickup</div>
-                    <div id="direction">Request doorstep collection of your e-waste</div>
+                    <div class="step">2</div>
+                    <h3 class="work">Schedule Pickup</h3>
+                    <p class="direction">Request doorstep collection of your e-waste.</p>
                 </div>
-
 
                 <div class="work-guide-box">
-                    <div id="step">3</div>
-                    <div id="work">Verify & Handover</div>
-                    <div id="direction">Collector verifies with OTP and picks up items</div>
+                    <div class="step">3</div>
+                    <h3 class="work">Verify & Handover</h3>
+                    <p class="direction">Collector verifies with OTP and picks up items.</p>
                 </div>
-
 
                 <div class="work-guide-box">
-                    <div id="step">4</div>
-                    <div id="work">Earn Rewards</div>
-                    <div id="direction">Get reward points and certificates</div>
+                    <div class="step">4</div>
+                    <h3 class="work">Earn Rewards</h3>
+                    <p class="direction">Get reward points and certificates.</p>
                 </div>
-
-
             </div>
+        </section>
 
-        </div>
-
-
-
-        <div class="recommendatin">
-            <p id="feature-level-text" class="recommendatin-l1">Ready to Make a Difference?</p>
+        <section class="recommendatin">
+            <span class="recommendatin-kicker">Ready to Make a Difference?</span>
+            <h2>Start your EcoLoop journey today.</h2>
             <p id="recommendatin-l2">Join thousands of users recycling responsibly today.</p>
-            <button id="recommendatin-l3">Start Recycling Now</button>
-        </div>
-
+            <button id="recommendatin-l3" type="button">Start Recycling Now</button>
+        </section>
     </main>
-
-
-
-
-
-
-
-
-
 
     <footer>
         <div class="footer">
-            <div class="footer-level">© 2026 E-Waste Manager. All rights reserved.</div>
+            <div class="footer-level">&copy; 2026 EcoLoop. All rights reserved.</div>
             <div class="footer-button">
-                <div>
-                    <a href="Awareness/awareness.html" class="footer-button-color">
-                        Awareness
-                    </a>
-                </div>
-                <div>
-                    <a href="Categories-rCenter/categories.html" class="footer-button-color">
-                        Categories
-                    </a>
-                </div>
-                <div>
-                    <a href="Contact/contact.html" class="footer-button-color">
-                        Contact
-                    </a>
-                </div>
+                <a href="Categories-rCenter/categories.html" class="footer-button-color">Categories</a>
+                <a href="Contact/contact.html" class="footer-button-color">Contact</a>
             </div>
         </div>
     </footer>
 
-
-
-
-
     <script src="index.js"></script>
-
 </body>
 
 </html>

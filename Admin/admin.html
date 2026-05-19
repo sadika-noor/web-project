@@ -2,155 +2,68 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Admin Dashboard</title>
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
-
+    <title>Admin Dashboard | EcoLoop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
     <link rel="stylesheet" href="admin.css">
-
 </head>
 
 <body>
-
-
-
-
-    <header>
-
-        <div class="nav-bar">
-
-
-
-
-            <div class="web-name">
-
-                <a href="#" class="web-name">
-
-                    <img src="Admin.jpg" alt="Logo" id="nav-logo">
-
-                    <h3>
-                        Admin Dashboard
-                    </h3>
-
-                </a>
-
-            </div>
-
-
-
-
-
-
-            <div class="button-section">
-
-                <div>
-
-                    <a href="" id="a-color">
-
-                        Welcome, Admin
-
-                    </a>
-
-                </div>
-
-
-
-                <button class="logout-btn" id="btn-logut">
-
-                    <img src="logout.png" class="icon">
-
-                    Logout
-
-                </button>
-
-            </div>
-
-        </div>
-
+    <header class="admin-header">
+        <a href="admin.html" class="brand"><span class="logo-mark"><i class="fa-solid fa-recycle"></i></span><span class="brand-copy"><span class="brand-name">EcoLoop</span><span class="brand-tagline">Admin Control</span></span></a>
+        <div class="admin-chip"><div><strong>Admin</strong><span>admin@ecoloop.com</span></div></div>
     </header>
-
-
-
-
-
-
-
-    <main>
-
-        <div class="main">
-
-
-
-
-
-            <div class="side-bar">
-
-
-
-
-
-                <div class="element active" onclick="statisticPage(this)" data-index="0">
-
-                    <i class="fa-solid fa-chart-column" id="feature-box-icon"></i>
-
-                    Statistics
-
+    <div class="admin-shell">
+        <aside class="admin-sidebar">
+            <div class="admin-card"><span class="admin-avatar">AD</span><div><strong>System Admin</strong><p>Central Control</p></div></div>
+            <nav class="admin-menu" aria-label="Admin navigation">
+                <a class="admin-menu-item active" href="admin.html"><i class="fa-solid fa-chart-line"></i>Dashboard</a>
+                <a class="admin-menu-item" href="users.html"><i class="fa-solid fa-users"></i>User Management</a>
+                <a class="admin-menu-item" href="recycling-centers.html"><i class="fa-solid fa-industry"></i>Recycling Centers</a>
+                <a class="admin-menu-item" href="categories-points.html"><i class="fa-solid fa-layer-group"></i>Categories & Points</a>
+                <a class="admin-menu-item" href="rewards.html"><i class="fa-solid fa-gift"></i>Reward / Redeem System</a>
+                <a class="admin-menu-item" href="certificate-requests.html"><i class="fa-solid fa-certificate"></i>Certificate System</a>
+                <a class="admin-menu-item" href="campaigns.html"><i class="fa-solid fa-bullhorn"></i>Campaigns / Awareness Posts</a>
+                <a class="admin-menu-item" href="reports.html"><i class="fa-solid fa-chart-pie"></i>Reports & Analytics</a>
+            </nav>
+            <button class="admin-menu-item logout-menu" type="button" id="btn-logut"><i class="fa-solid fa-arrow-right-from-bracket"></i>Logout</button>
+        </aside>
+        <main class="admin-content">
+            <section class="admin-section">
+                <div class="section-heading"><div><span class="eyebrow">Dashboard</span><h1>System overview</h1><p>Operational totals and performance indicators for EcoLoop.</p></div></div>
+                <div class="summary-grid">
+                    <article class="summary-card"><i class="fa-solid fa-users"></i><p>Total Users</p><strong>156</strong></article>
+                    <article class="summary-card"><i class="fa-solid fa-truck-fast"></i><p>Total Collectors</p><strong>18</strong></article>
+                    <article class="summary-card"><i class="fa-solid fa-industry"></i><p>Total Recycling Centers</p><strong>12</strong></article>
+                    <article class="summary-card"><i class="fa-solid fa-clipboard-list"></i><p>Total Pickups</p><strong>342</strong></article>
+                    <article class="summary-card"><i class="fa-solid fa-recycle"></i><p>Total Waste Processed</p><strong>4,567 kg</strong></article>
                 </div>
-
-
-
-
-
-
-
-                <div class="element" onclick="approvalPage(this)" data-index="1">
-
-                    <i class="fa-solid fa-user-check" id="feature-box-icon"></i>
-
-                    Approvals
-
+                <div class="analytics-grid">
+                    <article class="chart-card">
+                        <h2>Total waste by category</h2>
+                        <div class="bar-list">
+                            <div class="bar-row"><span>Mobile</span><div class="bar-track"><div class="bar-fill" style="width: 72%"></div></div><strong>1,240 kg</strong></div>
+                            <div class="bar-row"><span>Laptop</span><div class="bar-track"><div class="bar-fill" style="width: 88%"></div></div><strong>1,510 kg</strong></div>
+                            <div class="bar-row"><span>Battery</span><div class="bar-track"><div class="bar-fill" style="width: 54%"></div></div><strong>930 kg</strong></div>
+                            <div class="bar-row"><span>Appliance</span><div class="bar-track"><div class="bar-fill" style="width: 65%"></div></div><strong>887 kg</strong></div>
+                        </div>
+                    </article>
+                    <article class="chart-card">
+                        <h2>Center performance</h2>
+                        <div class="bar-list">
+                            <div class="bar-row"><span>GreenTech</span><div class="bar-track"><div class="bar-fill" style="width: 92%"></div></div><strong>92%</strong></div>
+                            <div class="bar-row"><span>EcoCycle</span><div class="bar-track"><div class="bar-fill" style="width: 78%"></div></div><strong>78%</strong></div>
+                            <div class="bar-row"><span>Urban Hub</span><div class="bar-track"><div class="bar-fill" style="width: 64%"></div></div><strong>64%</strong></div>
+                        </div>
+                        <div class="top-center"><strong>Top performing center</strong><p>GreenTech Recycling leads this month with the highest processed volume and certificate completion rate.</p></div>
+                    </article>
                 </div>
-
-
-
-
-
-                <div class="element" onclick="campaignsPage(this)" data-index="2">
-
-                    <i class="fa-solid fa-bullhorn" id="feature-box-icon"></i>
-
-                    Campaigns
-
-                </div>
-
-            </div>
-
-
-
-
-
-
-
-            <iframe id="frame" src="statistics.html">
-
-            </iframe>
-
-        </div>
-
-    </main>
-
-
-
-
-
-
+            </section>
+        </main>
+    </div>
+    <div class="toast" id="adminToast"></div>
     <script src="admin.js"></script>
-
 </body>
 
 </html>

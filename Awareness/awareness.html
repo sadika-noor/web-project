@@ -4,216 +4,192 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Awareness</title>
-
-
+  <title>EcoLoop Awareness | Giving electronics a second life</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-
-
-
-  <header>
-    <div class="nav-bar">
-
-
-
-
-      <div class="web-name">
-        <a href="#" class="web-name">
-          <img src="logo.png" alt="Logo" id="nav-logo">
-          <h3>E-Waste Manager</h3>
-        </a>
-      </div>
-
-
-
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="Primary navigation">
+      <a href="../index.html" class="brand">
+        <span class="logo-mark">
+          <img src="logo.png" alt="EcoLoop logo" id="nav-logo">
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">EcoLoop</span>
+          <span class="brand-tagline">Giving electronics a second life</span>
+        </span>
+      </a>
 
       <div class="button-section">
-        <div>
-          <a href="../index.html" id="a-color">
-            Home
-          </a>
-        </div>
-        <div>
-          <a href="awareness.html" id="a-color">
-            Awareness
-          </a>
-        </div>
-        <div>
-          <a href="../Categories-rCenter/categories.html" id="a-color">
-            Categories
-          </a>
-        </div>
-        <div>
-          <a href="../Contact/contact.html" id="a-color">
-            Contact
-          </a>
-        </div>
-        <div>
-          <a href="../Login-SignUp/login.html" id="a-color">
-            Login
-          </a>
-        </div>
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../Categories-rCenter/categories.html" class="nav-link">Categories</a>
+        <a href="../Contact/contact.html" class="nav-link">Contact</a>
+        <a href="../Login-SignUp/login.html" class="nav-link nav-cta">Login</a>
       </div>
-
-
-
-    </div>
+    </nav>
   </header>
 
+  <main>
+    <section class="article-shell">
+      <aside class="article-rail" aria-label="Article topics">
+        <span>Read Guide</span>
+        <a href="#learn">Why it matters</a>
+        <a href="#risks">Risks</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#help">How to help</a>
+      </aside>
 
-  <main class="container">
+      <div class="article-main">
+        <header class="article-header">
+          <span class="eyebrow">E-Waste Awareness</span>
+          <h1>Small devices can create a big environmental story.</h1>
+          <p>
+            Learn how broken phones, batteries, chargers, and old electronics affect health, climate, and communities,
+            then discover how EcoLoop helps give electronics a second life.
+          </p>
+          <div class="hero-actions">
+            <a href="../Login-SignUp/login.html" class="primary-btn">Start Recycling</a>
+            <a href="#learn" class="ghost-btn">Explore Impact</a>
+          </div>
+        </header>
 
-
-    <section class="hero">
-      <h1>E-Waste Awareness</h1>
-      <p>
-        Learn about the importance of responsible electronic waste management
-      </p>
+      </div>
     </section>
 
-
-    <section class="cards">
-
-      <div class="card">
-        <div class="icon recycle">
-          <img src="recycle.png" alt="Recycle Icon">
-        </div>
-
-        <h3>Why Recycle E-Waste?</h3>
-
+    <section class="section intro-section" id="learn">
+      <div class="section-heading">
+        <span class="eyebrow dark">Why It Matters</span>
+        <h2>E-waste is not ordinary trash.</h2>
         <p>
-          Electronic waste contains valuable materials like gold,
-          silver, copper, and rare earth elements. Recycling
-          prevents these from ending up in landfills and reduces
-          environmental pollution.
+          Electronics contain metals, plastics, glass, chemicals, and batteries. When dumped or burned, they can harm
+          people and the planet. When collected properly, they become valuable resources.
         </p>
       </div>
-
-      <div class="card">
-        <div class="icon warning">
-          <img src="warning.png" alt="Warning Icon">
-        </div>
-
-        <h3>E-Waste Health Hazards</h3>
-
-        <p>
-          Improper disposal of e-waste can release toxic
-          substances like lead, mercury, and cadmium into soil
-          and water, posing serious health risks to communities.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="icon lock">
-          <img src="lock.png" alt="Lock Icon">
-        </div>
-
-        <h3>Data Security</h3>
-
-        <p>
-          Always wipe your data before recycling devices. Our
-          certified recycling centers ensure secure data
-          destruction and electronics.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="icon economy">
-          <img src="refresh.png" alt="Economy Icon">
-        </div>
-
-        <h3>Circular Economy</h3>
-
-        <p>
-          Recycling e-waste contributes to a circular economy
-          where materials are recovered and reused, reducing
-          the need for mining and manufacturing.
-        </p>
-      </div>
-
     </section>
 
-
-    <section class="campaigns">
-
-      <h2 id="notice-11">Recent Campaigns & Notices</h2>
-
-      <div class="notice">
-        <div class="notice-top">
-          <h4>E-Waste Awareness Week</h4>
-          <span class="tag event">event</span>
+    <section class="story-grid" id="risks">
+      <article class="impact-card danger-card">
+        <div class="image-panel e-waste-img">
+          <img src="warning.png" alt="">
+          <span>E-waste danger</span>
         </div>
-
-        <p>
-          Join us for E-Waste Awareness Week! Learn about the importance of proper electronic waste disposal and
-          recycling.
-        </p>
-
-        <small>Posted on 3/15/2025</small>
-      </div>
-
-      <div class="notice">
-        <div class="notice-top">
-          <h4>New Collection Points</h4>
-          <span class="tag notice">notice</span>
+        <div class="card-body">
+          <span class="topic-label">Hazard</span>
+          <h3>Dangers of electronic waste</h3>
+          <p>
+            Old monitors, circuit boards, wires, and devices may contain lead, mercury, cadmium, and flame retardants.
+            If they are dumped in open spaces, toxic materials can leak into soil and water.
+          </p>
+          <div class="did-you-know">
+            <strong>Did You Know?</strong>
+            <span>E-waste can contain both valuable metals and harmful substances, which is why safe handling matters.</span>
+          </div>
         </div>
+      </article>
 
-        <p>
-          We have added 5 new collection points in your area. Check our app for locations.
-        </p>
-
-        <small>Posted on 3/18/2025</small>
-      </div>
-
-      <div class="notice">
-        <div class="notice-top">
-          <h4>Recycle Your Old Phones</h4>
-          <span class="tag awareness">awareness</span>
+      <article class="impact-card battery-card-large">
+        <div class="image-panel battery-img">
+          <i class="fa-solid fa-car-battery"></i>
+          <span>Batteries</span>
         </div>
+        <div class="card-body">
+          <span class="topic-label yellow">Safety</span>
+          <h3>Harmful effects of batteries and broken electronics</h3>
+          <p>
+            Damaged batteries can leak chemicals, overheat, or create fire risks. Broken screens and exposed parts can
+            also injure handlers when mixed with regular household waste.
+          </p>
+          <div class="did-you-know yellow-box">
+            <strong>Did You Know?</strong>
+            <span>Separating batteries before disposal helps protect collectors, recycling workers, and families.</span>
+          </div>
+        </div>
+      </article>
 
-        <p>
-          Did you know? Recycling one million cell phones can recover 35,000 lbs of copper, 772 lbs of silver, 75 lbs of
-          gold, and 33 lbs of palladium.
-        </p>
-
-        <small>Posted on 3/20/2025</small>
-      </div>
-
+      <article class="impact-card pollution-card">
+        <div class="image-panel pollution-img">
+          <i class="fa-solid fa-smog"></i>
+          <span>Pollution</span>
+        </div>
+        <div class="card-body">
+          <span class="topic-label blue">Climate</span>
+          <h3>Pollution and global warming impact</h3>
+          <p>
+            Burning e-waste releases polluted smoke, while manufacturing new electronics requires mining, energy, and
+            transport. Recycling reduces the demand for raw materials and helps lower emissions.
+          </p>
+          <div class="did-you-know blue-box">
+            <strong>Did You Know?</strong>
+            <span>Recovering materials from old devices can reduce the environmental cost of making new electronics.</span>
+          </div>
+        </div>
+      </article>
     </section>
 
-
-    <section class="impact">
-
-      <h2>Our Environmental Impact</h2>
-
-      <div class="impact-box">
-
-        <div class="impact-item">
-          <h3>4,567 kg</h3>
-          <p>E-Waste Recycled</p>
-        </div>
-
-        <div class="impact-item">
-          <h3>2,890 kg</h3>
-          <p>CO₂ Emissions Prevented</p>
-        </div>
-
-        <div class="impact-item">
-          <h3>156</h3>
-          <p>Active Contributors</p>
-        </div>
-
+    <section class="benefits-section" id="benefits">
+      <div class="section-heading">
+        <span class="eyebrow dark">Recycling Benefits</span>
+        <h2>What responsible recycling creates.</h2>
       </div>
 
+      <div class="benefit-grid">
+        <div class="benefit-card">
+          <i class="fa-solid fa-seedling"></i>
+          <h3>Cleaner communities</h3>
+          <p>Less toxic waste reaches streets, drains, soil, and waterways.</p>
+        </div>
+        <div class="benefit-card">
+          <i class="fa-solid fa-gem"></i>
+          <h3>Recovered materials</h3>
+          <p>Metals and useful parts can return to the production cycle.</p>
+        </div>
+        <div class="benefit-card">
+          <i class="fa-solid fa-temperature-low"></i>
+          <h3>Lower emissions</h3>
+          <p>Recycling can reduce the need for energy-heavy extraction and manufacturing.</p>
+        </div>
+        <div class="benefit-card">
+          <i class="fa-solid fa-shield-heart"></i>
+          <h3>Safer handling</h3>
+          <p>Collectors and recycling centers manage devices through safer workflows.</p>
+        </div>
+      </div>
     </section>
 
+    <section class="help-section" id="help">
+      <div class="help-content">
+        <span class="eyebrow">How Users Can Help</span>
+        <h2>Your next old device can make a positive impact.</h2>
+        <p>
+          Keep electronics out of regular trash, remove personal data, separate batteries when possible, and submit a
+          pickup request through EcoLoop so verified collectors can route items to recycling centers.
+        </p>
+      </div>
+
+      <div class="action-list">
+        <div class="action-item">
+          <span>01</span>
+          <p>Collect unused phones, chargers, headphones, batteries, and small electronics at home.</p>
+        </div>
+        <div class="action-item">
+          <span>02</span>
+          <p>Back up and erase your data before handing over smart devices.</p>
+        </div>
+        <div class="action-item">
+          <span>03</span>
+          <p>Use EcoLoop to request pickup and send e-waste to responsible recycling centers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <span class="eyebrow">EcoLoop</span>
+      <h2>Giving electronics a second life starts with awareness.</h2>
+      <a href="../Login-SignUp/login.html" class="primary-btn">Recycle With EcoLoop</a>
+    </section>
   </main>
-
 </body>
 
 </html>

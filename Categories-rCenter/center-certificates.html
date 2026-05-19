@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificates | EcoLoop</title>
+    <link rel="stylesheet" href="sll.css">
+</head>
+
+<body class="center-dashboard">
+    <header class="center-header">
+        <a href="../index.html" class="brand"><span class="brand-mark"><span class="material-icons-outlined">recycling</span></span><span class="brand-copy"><span class="brand-name">EcoLoop</span><span class="brand-tagline">Recycling Center</span></span></a>
+        <div class="center-chip"><div><strong>GreenTech Recycling</strong><span>Center ID: RC-102</span></div></div>
+    </header>
+
+    <div class="center-shell">
+        <aside class="center-sidebar">
+            <div class="center-card"><span class="center-avatar">GT</span><div><strong>GreenTech Recycling</strong><p>Certified Processing Center</p></div></div>
+            <nav class="center-menu" aria-label="Recycling center navigation">
+                <a class="center-menu-item" href="center-overview.html"><span class="material-icons-outlined">dashboard</span>Overview</a>
+                <a class="center-menu-item" href="center-incoming.html"><span class="material-icons-outlined">move_to_inbox</span>Incoming Pickups</a>
+                <a class="center-menu-item" href="center-received.html"><span class="material-icons-outlined">inventory_2</span>Received Items</a>
+                <a class="center-menu-item active" href="center-certificates.html"><span class="material-icons-outlined">workspace_premium</span>Certificates</a>
+                <a class="center-menu-item" href="center-impact.html"><span class="material-icons-outlined">eco</span>Eco Impact</a>
+                <a class="center-menu-item" href="center-profile.html"><span class="material-icons-outlined">business</span>Profile</a>
+            </nav>
+            <button class="center-menu-item logout-menu" type="button" id="btn-logut"><span class="material-icons-outlined">logout</span>Logout</button>
+        </aside>
+
+        <main class="center-content">
+            <section class="center-section">
+                <div class="center-heading">
+                    <span class="eyebrow dark">Certificates</span>
+                    <h1>Request recycling certificates</h1>
+                    <p>Send completed processing records to the admin approval queue.</p>
+                </div>
+
+                <div class="certificate-grid">
+                    <article class="certificate-card" data-certificate-id="R501" data-item-type="Mobile Phones" data-quantity="20 items" data-status="Received" data-center="GreenTech Recycling">
+                        <div class="certificate-card-main">
+                            <span class="center-status processed">Ready</span>
+                            <h2>Certificate R501</h2>
+                            <dl class="certificate-details">
+                                <div><dt>Item Type</dt><dd>Mobile Phones</dd></div>
+                                <div><dt>Quantity</dt><dd>20 items</dd></div>
+                                <div><dt>Status</dt><dd>Received</dd></div>
+                                <div><dt>Center</dt><dd>GreenTech Recycling</dd></div>
+                            </dl>
+                        </div>
+                        <button class="center-action certificate-btn" type="button">Request Certificate</button>
+                    </article>
+                    <article class="certificate-card" data-certificate-id="R502" data-item-type="Mixed Electronics" data-quantity="12 items" data-status="Processing" data-center="GreenTech Recycling">
+                        <div class="certificate-card-main">
+                            <span class="center-status processed">Ready</span>
+                            <h2>Certificate R502</h2>
+                            <dl class="certificate-details">
+                                <div><dt>Item Type</dt><dd>Mixed Electronics</dd></div>
+                                <div><dt>Quantity</dt><dd>12 items</dd></div>
+                                <div><dt>Status</dt><dd>Processing</dd></div>
+                                <div><dt>Center</dt><dd>GreenTech Recycling</dd></div>
+                            </dl>
+                        </div>
+                        <button class="center-action certificate-btn" type="button">Request Certificate</button>
+                    </article>
+                    <article class="certificate-card" data-certificate-id="R503" data-item-type="Batteries" data-quantity="30 items" data-status="Pending Classification" data-center="GreenTech Recycling">
+                        <div class="certificate-card-main">
+                            <span class="center-status processed">Ready</span>
+                            <h2>Certificate R503</h2>
+                            <dl class="certificate-details">
+                                <div><dt>Item Type</dt><dd>Batteries</dd></div>
+                                <div><dt>Quantity</dt><dd>30 items</dd></div>
+                                <div><dt>Status</dt><dd>Pending Classification</dd></div>
+                                <div><dt>Center</dt><dd>GreenTech Recycling</dd></div>
+                            </dl>
+                        </div>
+                        <button class="center-action certificate-btn" type="button">Request Certificate</button>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="center-toast" id="centerToast">Certificate request sent.</div>
+    <script src="r_center.js"></script>
+</body>
+
+</html>

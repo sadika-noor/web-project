@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recycling Center Overview | EcoLoop</title>
+    <link rel="stylesheet" href="sll.css">
+</head>
+
+<body class="center-dashboard">
+    <header class="center-header">
+        <a href="../index.html" class="brand">
+            <span class="brand-mark"><span class="material-icons-outlined">recycling</span></span>
+            <span class="brand-copy"><span class="brand-name">EcoLoop</span><span class="brand-tagline">Recycling Center</span></span>
+        </a>
+        <div class="center-chip"><div><strong>GreenTech Recycling</strong><span>Center ID: RC-102</span></div></div>
+    </header>
+
+    <div class="center-shell">
+        <aside class="center-sidebar">
+            <div class="center-card"><span class="center-avatar">GT</span><div><strong>GreenTech Recycling</strong><p>Certified Processing Center</p></div></div>
+            <nav class="center-menu" aria-label="Recycling center navigation">
+                <a class="center-menu-item active" href="center-overview.html"><span class="material-icons-outlined">dashboard</span>Overview</a>
+                <a class="center-menu-item" href="center-incoming.html"><span class="material-icons-outlined">move_to_inbox</span>Incoming Pickups</a>
+                <a class="center-menu-item" href="center-received.html"><span class="material-icons-outlined">inventory_2</span>Received Items</a>
+                <a class="center-menu-item" href="center-certificates.html"><span class="material-icons-outlined">workspace_premium</span>Certificates</a>
+                <a class="center-menu-item" href="center-impact.html"><span class="material-icons-outlined">eco</span>Eco Impact</a>
+                <a class="center-menu-item" href="center-profile.html"><span class="material-icons-outlined">business</span>Profile</a>
+            </nav>
+            <button class="center-menu-item logout-menu" type="button" id="btn-logut"><span class="material-icons-outlined">logout</span>Logout</button>
+        </aside>
+
+        <main class="center-content">
+            <section class="center-section">
+                <div class="center-heading">
+                    <span class="eyebrow dark">Overview</span>
+                    <h1>Recycling center operations</h1>
+                    <p>Monitor incoming pickups and processed item totals for GreenTech Recycling.</p>
+                </div>
+
+                <div class="center-summary-grid overview-summary-clean">
+                    <article class="center-summary-card">
+                        <span class="material-icons-outlined">move_to_inbox</span>
+                        <p>Incoming Pickups</p>
+                        <strong>3</strong>
+                    </article>
+                    <article class="center-summary-card">
+                        <span class="material-icons-outlined blue">inventory_2</span>
+                        <p>Total Processed Items</p>
+                        <strong>62</strong>
+                    </article>
+                </div>
+
+                <article class="center-panel overview-snapshot">
+                    <h2>Incoming pickup snapshot</h2>
+                    <div class="mini-list">
+                        <div><strong>R-501</strong><span>Mobile Phones, 20 items, received</span></div>
+                        <div><strong>R-502</strong><span>Mixed Electronics, 12 items, processing</span></div>
+                        <div><strong>R-503</strong><span>Batteries, 30 items, pending classification</span></div>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <script src="r_center.js"></script>
+</body>
+
+</html>

@@ -1,54 +1,84 @@
-let images = ["banner1.jpg", "banner2.jpg", "banner3.jpg"];
-let index = 0;
+const slides = document.querySelectorAll(".slide");
+const dots = document.querySelectorAll(".dot");
+const nextButton = document.querySelector(".carousel-control.next");
+const prevButton = document.querySelector(".carousel-control.prev");
+const carousel = document.querySelector(".hero-carousel");
+const navToggle = document.querySelector(".nav-toggle");
+const navMenu = document.querySelector(".button-section");
+const startButton = document.getElementById("recommendatin-l3");
 
-let banner = document.getElementById("banner");
-let slider = document.querySelector(".slider");
+let currentSlide = 0;
+let slideTimer;
 
-let interval;
+function showSlide(nextIndex) {
+    currentSlide = (nextIndex + slides.length) % slides.length;
 
-function slide() {
-    let nextIndex = (index + 1) % images.length;
+    slides.forEach((slide, index) => {
+        slide.classList.toggle("active", index === currentSlide);
+    });
 
-    let img = new Image();
-    img.src = images[nextIndex];
-
-    banner.style.transform = "translateX(100%)";
-    banner.style.opacity = "0";
-
-    setTimeout(() => {
-        banner.src = images[nextIndex];
-
-        banner.style.transition = "none";
-        banner.style.transform = "translateX(-100%)";
-
-        banner.offsetHeight;
-
-        banner.style.transition = "transform 1s ease-in-out, opacity 1s ease-in-out";
-        banner.style.transform = "translateX(0)";
-        banner.style.opacity = "1";
-
-        index = nextIndex;
-    }, 1000);
+    dots.forEach((dot, index) => {
+        dot.classList.toggle("active", index === currentSlide);
+    });
 }
 
-function startSlider() {
-    interval = setInterval(slide, 4000);
+function nextSlide() {
+    showSlide(currentSlide + 1);
 }
 
-function stopSlider() {
-    clearInterval(interval);
+function previousSlide() {
+    showSlide(currentSlide - 1);
 }
 
+function startCarousel() {
+    slideTimer = setInterval(nextSlide, 5000);
+}
 
-slider.addEventListener("mouseenter", stopSlider);
-slider.addEventListener("mouseleave", startSlider);
+function stopCarousel() {
+    clearInterval(slideTimer);
+}
 
-startSlider();
+function restartCarousel() {
+    stopCarousel();
+    startCarousel();
+}
 
+nextButton.addEventListener("click", () => {
+    nextSlide();
+    restartCarousel();
+});
 
+prevButton.addEventListener("click", () => {
+    previousSlide();
+    restartCarousel();
+});
 
+dots.forEach((dot, index) => {
+    dot.addEventListener("click", () => {
+        showSlide(index);
+        restartCarousel();
+    });
+});
 
-let btn1 = document.getElementById("recommendatin-l3");
-btn1.onclick = function () {
+carousel.addEventListener("mouseenter", stopCarousel);
+carousel.addEventListener("mouseleave", startCarousel);
+
+navToggle.addEventListener("click", () => {
+    const isOpen = navMenu.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", String(isOpen));
+    navToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+});
+
+navMenu.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+        navMenu.classList.remove("open");
+        navToggle.setAttribute("aria-expanded", "false");
+        navToggle.setAttribute("aria-label", "Open navigation menu");
+    });
+});
+
+startButton.addEventListener("click", () => {
     window.location.href = "Login-SignUp/login.html";
-}
+});
+
+startCarousel();

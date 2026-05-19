@@ -1,63 +1,57 @@
-let btn1 = document.getElementById("login1-btn");
-let btn2 = document.getElementById("signup1-btn");
 let email = document.getElementById("email");
 let pass = document.getElementById("pass");
-let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-btn1.onclick = function () {
-    window.location.href = "login.html";
-}
-
-btn2.onclick = function () {
-    window.location.href = "signup.html";
-}
-
-
-
-let select = document.getElementById("select-option");
 let btn = document.getElementById("login-btn");
 
-btn.onclick = function () {
+const DEMO_ACCOUNTS = {
+    admin: {
+        email: "admin@ecoloop.com",
+        password: "admin123",
+        redirect: "../Admin/admin.html"
+    },
+    collector: {
+        email: "collector@ecoloop.com",
+        password: "collector123",
+        redirect: "../collector-dashboard.html"
+    },
+    recyclingCenter: {
+        email: "center1@ecoloop.com",
+        password: "center123",
+        redirect: "../center-dashboard.html"
+    }
+};
 
-    if (email.value == "") {
-        alert("Please Enter Your Email!")
+function handleLogin(event) {
+    if (event) {
+        event.preventDefault();
     }
 
-    else if (!emailPattern.test(email.value)) {
-        alert("Invalid email format!");
-    }
+    let loginEmail = email.value.trim().toLowerCase();
+    let loginPassword = pass.value;
 
-    else if (pass.value == "") {
-        alert("Please Enter Your Password!")
+    if (loginEmail == "") {
+        alert("Please Enter Your Email!");
     }
-
-    else if (select.value == "") {
-        alert("Please Select Your Account Type!");
+    else if (loginPassword == "") {
+        alert("Please Enter Your Password!");
     }
-
+    else if (loginEmail === DEMO_ACCOUNTS.admin.email && loginPassword === DEMO_ACCOUNTS.admin.password) {
+        window.location.href = DEMO_ACCOUNTS.admin.redirect;
+    }
+    else if (loginEmail === DEMO_ACCOUNTS.collector.email && loginPassword === DEMO_ACCOUNTS.collector.password) {
+        window.location.href = DEMO_ACCOUNTS.collector.redirect;
+    }
+    else if (loginEmail === DEMO_ACCOUNTS.recyclingCenter.email && loginPassword === DEMO_ACCOUNTS.recyclingCenter.password) {
+        window.location.href = DEMO_ACCOUNTS.recyclingCenter.redirect;
+    }
     else {
-
-        if (select.value == "user") {
-
-            window.location.href = "../User/user.html";
-
-        }
-
-        else if (select.value == "collector") {
-
-            window.location.href = "../Collector/collector.html";
-
-        }
-        else if (select.value == "recycling") {
-
-            window.location.href = "../Categories-rCenter/r_center1.html";
-
-        }
-        else if (select.value == "admin") {
-
-            window.location.href = "../Admin/admin.html";
-
-        }
+        window.location.href = "../user-dashboard.html";
     }
-
 }
+
+btn.addEventListener("click", handleLogin);
+
+pass.addEventListener("keydown", function (event) {
+    if (event.key === "Enter") {
+        handleLogin(event);
+    }
+});

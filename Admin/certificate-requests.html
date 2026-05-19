@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate System | EcoLoop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+    <header class="admin-header">
+        <a href="admin.html" class="brand"><span class="logo-mark"><i class="fa-solid fa-recycle"></i></span><span class="brand-copy"><span class="brand-name">EcoLoop</span><span class="brand-tagline">Admin Control</span></span></a>
+        <div class="admin-chip"><div><strong>Admin</strong><span>admin@ecoloop.com</span></div></div>
+    </header>
+    <div class="admin-shell">
+        <aside class="admin-sidebar">
+            <div class="admin-card"><span class="admin-avatar">AD</span><div><strong>System Admin</strong><p>Central Control</p></div></div>
+            <nav class="admin-menu" aria-label="Admin navigation">
+                <a class="admin-menu-item" href="admin.html"><i class="fa-solid fa-chart-line"></i>Dashboard</a>
+                <a class="admin-menu-item" href="users.html"><i class="fa-solid fa-users"></i>User Management</a>
+                <a class="admin-menu-item" href="recycling-centers.html"><i class="fa-solid fa-industry"></i>Recycling Centers</a>
+                <a class="admin-menu-item" href="categories-points.html"><i class="fa-solid fa-layer-group"></i>Categories & Points</a>
+                <a class="admin-menu-item" href="rewards.html"><i class="fa-solid fa-gift"></i>Reward / Redeem System</a>
+                <a class="admin-menu-item active" href="certificate-requests.html"><i class="fa-solid fa-certificate"></i>Certificate System</a>
+                <a class="admin-menu-item" href="campaigns.html"><i class="fa-solid fa-bullhorn"></i>Campaigns / Awareness Posts</a>
+                <a class="admin-menu-item" href="reports.html"><i class="fa-solid fa-chart-pie"></i>Reports & Analytics</a>
+            </nav>
+            <button class="admin-menu-item logout-menu" type="button" id="btn-logut"><i class="fa-solid fa-arrow-right-from-bracket"></i>Logout</button>
+        </aside>
+        <main class="admin-content">
+            <section class="admin-section stack">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">Certificate System</span>
+                        <h1>Request approval workflow</h1>
+                        <p>Pending recycling center requests move into generated certificates after approval.</p>
+                    </div>
+                </div>
+                <div class="panel">
+                    <div class="panel-heading">
+                        <h2>Certificate Requests</h2>
+                        <span class="table-note">Pending requests only</span>
+                    </div>
+                    <div class="table-wrap">
+                        <table class="admin-table">
+                            <thead><tr><th>Request ID</th><th>Item Type</th><th>Quantity</th><th>Processing Status</th><th>Center ID</th><th>Center Name</th><th>Status</th><th>Action</th></tr></thead>
+                            <tbody id="certificateRequestTable"></tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="panel">
+                    <div class="panel-heading">
+                        <h2>Generated Certificates</h2>
+                        <span class="table-note">Approved certificates only</span>
+                    </div>
+                    <div class="table-wrap">
+                        <table class="admin-table">
+                            <thead><tr><th>Certificate ID</th><th>Item Type</th><th>Quantity</th><th>Recycling Center</th><th>Status</th></tr></thead>
+                            <tbody id="generatedCertificateTable"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <div class="toast" id="adminToast"></div>
+    <script src="admin.js"></script>
+</body>
+
+</html>

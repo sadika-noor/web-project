@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incoming Pickups | EcoLoop</title>
+    <link rel="stylesheet" href="sll.css">
+</head>
+
+<body class="center-dashboard">
+    <header class="center-header">
+        <a href="../index.html" class="brand"><span class="brand-mark"><span class="material-icons-outlined">recycling</span></span><span class="brand-copy"><span class="brand-name">EcoLoop</span><span class="brand-tagline">Recycling Center</span></span></a>
+        <div class="center-chip"><div><strong>GreenTech Recycling</strong><span>Center ID: RC-102</span></div></div>
+    </header>
+
+    <div class="center-shell">
+        <aside class="center-sidebar">
+            <div class="center-card"><span class="center-avatar">GT</span><div><strong>GreenTech Recycling</strong><p>Certified Processing Center</p></div></div>
+            <nav class="center-menu" aria-label="Recycling center navigation">
+                <a class="center-menu-item" href="center-overview.html"><span class="material-icons-outlined">dashboard</span>Overview</a>
+                <a class="center-menu-item active" href="center-incoming.html"><span class="material-icons-outlined">move_to_inbox</span>Incoming Pickups</a>
+                <a class="center-menu-item" href="center-received.html"><span class="material-icons-outlined">inventory_2</span>Received Items</a>
+                <a class="center-menu-item" href="center-certificates.html"><span class="material-icons-outlined">workspace_premium</span>Certificates</a>
+                <a class="center-menu-item" href="center-impact.html"><span class="material-icons-outlined">eco</span>Eco Impact</a>
+                <a class="center-menu-item" href="center-profile.html"><span class="material-icons-outlined">business</span>Profile</a>
+            </nav>
+            <button class="center-menu-item logout-menu" type="button" id="btn-logut"><span class="material-icons-outlined">logout</span>Logout</button>
+        </aside>
+
+        <main class="center-content">
+            <section class="center-section">
+                <div class="center-heading">
+                    <span class="eyebrow dark">Incoming Pickups</span>
+                    <h1>Assigned e-waste arrivals</h1>
+                    <p>Mark pickups as received once the collector delivers the verified items to the center.</p>
+                </div>
+
+                <div class="table-wrap">
+                    <table class="center-table">
+                        <thead>
+                            <tr>
+                                <th>Arrival ID</th>
+                                <th>Item</th>
+                                <th>Quantity</th>
+                                <th>Collector</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr data-pickup-id="R-501">
+                                <td>R-501</td>
+                                <td>Mobile Phones</td>
+                                <td>20 items</td>
+                                <td>David Brown</td>
+                                <td><span class="center-status received">Received</span></td>
+                                <td><button class="center-action receive-btn" type="button" disabled>Received</button></td>
+                            </tr>
+                            <tr data-pickup-id="R-502">
+                                <td>R-502</td>
+                                <td>Mixed Electronics</td>
+                                <td>12 items</td>
+                                <td>David Brown</td>
+                                <td><span class="center-status transit">Processing</span></td>
+                                <td><button class="center-action receive-btn" type="button">Mark Received</button></td>
+                            </tr>
+                            <tr data-pickup-id="R-503">
+                                <td>R-503</td>
+                                <td>Batteries</td>
+                                <td>30 items</td>
+                                <td>David Brown</td>
+                                <td><span class="center-status assigned">Pending Classification</span></td>
+                                <td><button class="center-action receive-btn" type="button">Mark Received</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="center-toast" id="centerToast">Pickup received.</div>
+    <script src="r_center.js"></script>
+</body>
+
+</html>

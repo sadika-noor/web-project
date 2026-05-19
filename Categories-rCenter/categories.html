@@ -1,23 +1,27 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-
-    <title>E-Waste Manager-Categories</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoLoop Categories & Rewards</title>
     <link rel="stylesheet" href="sll.css">
-
 </head>
 
 <body>
     <header class="public-nav">
-        <div class="web-name">
-            <span class="material-icons-outlined">recycling</span>
-            E-Waste Manager
+        <a href="../index.html" class="brand">
+            <span class="brand-mark">
+                <span class="material-icons-outlined">recycling</span>
+            </span>
+            <span class="brand-copy">
+                <span class="brand-name">EcoLoop</span>
+                <span class="brand-tagline">Giving electronics a second life</span>
+            </span>
+        </a>
 
-        </div>
-        <nav class="nav-links">
+        <nav class="nav-links" aria-label="Primary navigation">
             <a href="../index.html">Home</a>
-            <a href="../Awareness/awareness.html">Awareness</a>
             <a href="categories.html" class="active">Categories</a>
             <a href="../Contact/contact.html">Contact</a>
             <a href="../Login-SignUp/login.html" class="btn-login">Login</a>
@@ -25,132 +29,222 @@
     </header>
 
     <main class="page-wrapper">
-        <div class="page-header">
-            <h1>Recyclable E-Waste Categories</h1>
-            <p>We accept various types of electronic waste for responsible recycling</p>
-        </div>
-
-        <div class="categories-grid">
-
-            <div class="category-card">
-                <div class="card-header-top">
-                    <div class="card-icon"><span class="material-icons-outlined icon-blue">smartphone</span></div>
-                    <div class="points-badge">20 pts</div>
-                </div>
-
-                <div class="card-content">
-                    <h3>Mobile Phones</h3>
-                    <p class="desc">Smartphones, feature phones, and accessories</p>
-                    <p class="examples-title">Examples include:</p>
-                    <ul>
-                        <li>Smartphones and feature phones</li>
-                        <li>Phone chargers and cables</li>
-                        <li>Phone cases with electronic parts</li>
-                    </ul>
-                </div>
+        <section class="category-hero">
+            <div class="hero-copy">
+                <span class="eyebrow">EcoLoop Categories</span>
+                <h1>Recycle more. Earn more. Make an impact.</h1>
+                <p>
+                    Submit accepted e-waste items, collect EcoPoints, and redeem rewards while helping electronics stay
+                    out of landfills.
+                </p>
             </div>
 
-            <div class="category-card">
-                <div class="card-header-top">
-                    <div class="card-icon"><span class="material-icons-outlined icon-dark">laptop_mac</span></div>
-                    <div class="points-badge">50 pts</div>
+            <div class="points-panel">
+                <div class="points-ring">
+                    <span>320</span>
+                    <small>EcoPoints</small>
                 </div>
-                <div class="card-content">
-                    <h3>Laptops & Computers</h3>
-                    <p class="desc">Laptops, desktops, and computer peripherals</p>
-                    <p class="examples-title">Examples include:</p>
-                    <ul>
-                        <li>Laptops and notebooks</li>
-                        <li>Desktop computers</li>
-                        <li>Keyboards, mice, webcams</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="category-card">
-                <div class="card-header-top">
-                    <div class="card-icon"><span class="material-icons-outlined icon-green">battery_full</span></div>
-                    <div class="points-badge">5 pts</div>
-                </div>
-                <div class="card-content">
-                    <h3>Batteries</h3>
-                    <p class="desc">Rechargeable and non-rechargeable batteries</p>
-                    <p class="examples-title">Examples include:</p>
-                    <ul>
-                        <li>Rechargeable batteries (Li-ion, NiMH)</li>
-                        <li>Laptop and phone batteries</li>
-                        <li>Power banks</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="category-card">
-                <div class="card-header-top">
-                    <div class="card-icon"><span class="material-icons-outlined icon-dark">electrical_services</span>
+                <div class="level-info">
+                    <span class="level-badge silver">Silver Recycler</span>
+                    <h3>80 points to Gold</h3>
+                    <div class="progress-track">
+                        <div class="progress-fill"></div>
                     </div>
-                    <div class="points-badge">10 pts</div>
-                </div>
-                <div class="card-content">
-                    <h3>Appliances</h3>
-                    <p class="desc">Small electronic appliances</p>
-                    <p class="examples-title">Examples include:</p>
-                    <ul>
-                        <li>Microwaves and toasters</li>
-                        <li>Coffee makers and blenders</li>
-                        <li>Electric kettles and irons</li>
-                    </ul>
+                    <p>Submit phones, batteries, laptops, or accessories to keep leveling up.</p>
                 </div>
             </div>
+        </section>
 
-            <div class="category-card">
-                <div class="card-header-top">
-                    <div class="card-icon"><span class="material-icons-outlined icon-blue">tablet_mac</span></div>
-                    <div class="points-badge">25 pts</div>
+        <section class="categories-section">
+            <div class="section-heading">
+                <div class="heading-main">
+                    <span class="eyebrow dark">Accepted Items</span>
+                    <h2>Choose your e-waste category</h2>
                 </div>
-                <div class="card-content">
-                    <h3>Tablets</h3>
-                    <p class="desc">iPads, Android tablets, and e-readers</p>
-                    <p class="examples-title">Examples include:</p>
-                    <ul>
-                        <li>iPads and Android tablets</li>
-                        <li>E-readers (Kindle, Kobo)</li>
-                        <li>Drawing tablets</li>
-                    </ul>
-                </div>
+                <p class="heading-note">Each item type earns EcoPoints based on recycling effort, material value, and safe handling needs.</p>
             </div>
 
-            <div class="category-card">
-                <div class="card-header-top">
-                    <div class="card-icon"><span class="material-icons-outlined icon-dark">monitor</span></div>
-                    <div class="points-badge">40 pts</div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="card-header-top">
+                        <div class="card-icon"><span class="material-icons-outlined icon-blue">smartphone</span></div>
+                        <div class="points-badge">+20 EcoPoints</div>
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Mobile Phones</h3>
+                        <p class="desc">Smartphones, feature phones, and accessories.</p>
+                        <p class="examples-title">Examples include:</p>
+                        <ul>
+                            <li>Smartphones and feature phones</li>
+                            <li>Phone chargers and cables</li>
+                            <li>Phone cases with electronic parts</li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="card-content">
-                    <h3>Monitors & TVs</h3>
-                    <p class="desc">Computer monitors and television sets</p>
-                    <p class="examples-title">Examples include:</p>
-                    <ul>
-                        <li>LCD and LED monitors</li>
-                        <li>CRT monitors and TVs</li>
-                        <li>Smart TVs and displays</li>
-                    </ul>
+
+                <div class="category-card featured-card">
+                    <div class="card-header-top">
+                        <div class="card-icon"><span class="material-icons-outlined icon-dark">laptop_mac</span></div>
+                        <div class="points-badge hot">+50 EcoPoints</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Laptops & Computers</h3>
+                        <p class="desc">Laptops, desktops, and computer peripherals.</p>
+                        <p class="examples-title">Examples include:</p>
+                        <ul>
+                            <li>Laptops and notebooks</li>
+                            <li>Desktop computers</li>
+                            <li>Keyboards, mice, webcams</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="card-header-top">
+                        <div class="card-icon"><span class="material-icons-outlined icon-green">battery_full</span></div>
+                        <div class="points-badge">+5 EcoPoints</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Batteries</h3>
+                        <p class="desc">Rechargeable and non-rechargeable batteries.</p>
+                        <p class="examples-title">Examples include:</p>
+                        <ul>
+                            <li>Rechargeable batteries (Li-ion, NiMH)</li>
+                            <li>Laptop and phone batteries</li>
+                            <li>Power banks</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="card-header-top">
+                        <div class="card-icon"><span class="material-icons-outlined icon-yellow">electrical_services</span>
+                        </div>
+                        <div class="points-badge">+10 EcoPoints</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Appliances</h3>
+                        <p class="desc">Small electronic appliances.</p>
+                        <p class="examples-title">Examples include:</p>
+                        <ul>
+                            <li>Microwaves and toasters</li>
+                            <li>Coffee makers and blenders</li>
+                            <li>Electric kettles and irons</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="card-header-top">
+                        <div class="card-icon"><span class="material-icons-outlined icon-blue">tablet_mac</span></div>
+                        <div class="points-badge">+25 EcoPoints</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Tablets</h3>
+                        <p class="desc">iPads, Android tablets, and e-readers.</p>
+                        <p class="examples-title">Examples include:</p>
+                        <ul>
+                            <li>iPads and Android tablets</li>
+                            <li>E-readers (Kindle, Kobo)</li>
+                            <li>Drawing tablets</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="card-header-top">
+                        <div class="card-icon"><span class="material-icons-outlined icon-dark">monitor</span></div>
+                        <div class="points-badge">+40 EcoPoints</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Monitors & TVs</h3>
+                        <p class="desc">Computer monitors and television sets.</p>
+                        <p class="examples-title">Examples include:</p>
+                        <ul>
+                            <li>LCD and LED monitors</li>
+                            <li>CRT monitors and TVs</li>
+                            <li>Smart TVs and displays</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
+        </section>
 
-        </div>
+        <section class="rewards-section">
+            <div class="rewards-intro">
+                <span class="eyebrow dark">Rewards & Redeem</span>
+                <h2>Turn EcoPoints into everyday rewards.</h2>
+                <p>
+                    EcoPoints make responsible recycling more motivating. Redeem points for digital rewards, useful
+                    vouchers, and recycler badges that celebrate your impact.
+                </p>
+            </div>
 
-        <div class="guidelines-box">
-            <h3>Important Guidelines</h3>
+            <div class="rewards-layout" id="publicRewardList">
+                <div class="redeem-card">
+                    <div class="reward-icon"><span class="material-icons-outlined">payments</span></div>
+                    <span class="reward-cost">150 pts</span>
+                    <h3>Mobile Recharge</h3>
+                    <p>Redeem EcoPoints for prepaid mobile recharge after successful e-waste submissions.</p>
+                </div>
+
+                <div class="redeem-card">
+                    <div class="reward-icon"><span class="material-icons-outlined">card_giftcard</span></div>
+                    <span class="reward-cost">300 pts</span>
+                    <h3>Gift Card</h3>
+                    <p>Unlock gift-card rewards for consistent recycling activity.</p>
+                </div>
+
+                <div class="redeem-card">
+                    <div class="reward-icon"><span class="material-icons-outlined">confirmation_number</span></div>
+                    <span class="reward-cost">220 pts</span>
+                    <h3>Discount Voucher</h3>
+                    <p>Use EcoPoints for discount vouchers from EcoLoop reward partners.</p>
+                </div>
+
+                <div class="badge-board">
+                    <h3>Eco Badge Levels</h3>
+                    <div class="badge-row">
+                        <span class="eco-badge bronze">Bronze</span>
+                        <div>
+                            <strong>Bronze Recycler</strong>
+                            <p>Start your recycling journey.</p>
+                        </div>
+                    </div>
+                    <div class="badge-row">
+                        <span class="eco-badge silver">Silver</span>
+                        <div>
+                            <strong>Silver Recycler</strong>
+                            <p>Keep submitting verified items.</p>
+                        </div>
+                    </div>
+                    <div class="badge-row">
+                        <span class="eco-badge gold">Gold</span>
+                        <div>
+                            <strong>Gold Recycler</strong>
+                            <p>Become a top EcoLoop contributor.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="guidelines-box">
+            <div>
+                <span class="eyebrow dark">Before Pickup</span>
+                <h3>Important Guidelines</h3>
+            </div>
             <ul>
-                <li>Please remove all personal data before recycling devices</li>
-                <li>Remove SIM cards and memory cards from phones and tablets</li>
-                <li>Do not send items with physical damage that could be hazardous</li>
-                <li>Batteries should be taped at terminals to prevent short circuits</li>
-                <li>Pack items securely to prevent damage during collection</li>
+                <li>Please remove all personal data before recycling devices.</li>
+                <li>Remove SIM cards and memory cards from phones and tablets.</li>
+                <li>Do not send items with physical damage that could be hazardous.</li>
+                <li>Batteries should be taped at terminals to prevent short circuits.</li>
+                <li>Pack items securely to prevent damage during collection.</li>
             </ul>
-        </div>
-
+        </section>
     </main>
-
+    <script src="categories.js"></script>
 </body>
 
 </html>

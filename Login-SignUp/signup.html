@@ -5,8 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SignUp</title>
-    <link rel="stylesheet" href="signup.css
-    ">
+    <link rel="stylesheet" href="signup.css">
 </head>
 
 <body>
@@ -20,8 +19,13 @@
 
             <div class="web-name">
                 <a href="#" class="web-name">
-                    <img src="logo.png" alt="Logo" id="nav-logo">
-                    <h3>E-Waste Manager</h3>
+                    <span class="logo-mark">
+                        <img src="logo.png" alt="EcoLoop logo" id="nav-logo">
+                    </span>
+                    <span class="brand-copy">
+                        <span class="brand-name">EcoLoop</span>
+                        <span class="brand-tagline">Giving electronics a second life</span>
+                    </span>
                 </a>
             </div>
 
@@ -35,22 +39,17 @@
                     </a>
                 </div>
                 <div>
-                    <a href="../Awareness/awareness.html" id="a-color">
-                        Awareness
-                    </a>
-                </div>
-                <div>
-                    <a href="" id="a-color">
+                    <a href="../Categories-rCenter/categories.html" id="a-color">
                         Categories
                     </a>
                 </div>
                 <div>
-                    <a href="" id="a-color">
+                    <a href="../Contact/contact.html" id="a-color">
                         Contact
                     </a>
                 </div>
                 <div>
-                    <a href="login.html" id="a-color">
+                    <a href="login.html" id="a-color" class="login-link">
                         Login
                     </a>
                 </div>
@@ -64,17 +63,6 @@
 
 
     <main>
-
-        <div class="login-box">
-
-            <div class="login-signup-level">
-                <div class="login login-l" id="login1-btn">Login</div>
-                <div class="signup login-l" id="signup1-btn">Signup</div>
-
-            </div>
-
-        </div>
-
 
         <div class="form-box">
             <div class="form-box-item">
@@ -121,27 +109,16 @@
                 </div>
 
 
-                <div class="input-level">
-                    Account Type
-                </div>
-                <div class="inpu1">
-                    <select id="select-option">
-                        <option value="" selected disabled>Select your type</option>
-                        <option value="user">User</option>
-                        <option value="collector">Collector</option>
-                        <option value="recycling">Recycling Center</option>
-                    </select>
-                </div>
-
-
-
                 <div class="form-button" id="create-btn">
                     Create Account
                 </div>
 
 
                 <div class="level3">
-                    Your account will be activated after admin approval
+                    New accounts are created as User accounts. You can request collector access after registration.
+                </div>
+                <div class="auth-switch">
+                    Already have an account? <a href="login.html">Login here</a>
                 </div>
             </div>
         </div>

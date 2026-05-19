@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collection History | EcoLoop</title>
+    <link rel="stylesheet" href="collector.css">
+</head>
+
+<body>
+    <header class="collector-header">
+        <a href="../index.html" class="brand">
+            <span class="logo-mark"><img src="logo.png" alt="EcoLoop logo"></span>
+            <span class="brand-copy"><span class="brand-name">EcoLoop</span><span class="brand-tagline">Collector Workflow</span></span>
+        </a>
+        <div class="collector-profile">
+            <div><strong id="headerCollectorName">David Brown</strong><span>Collector ID: ABC-1234</span></div>
+            <span class="avatar">DB</span>
+        </div>
+    </header>
+
+    <div class="collector-shell">
+        <aside class="sidebar">
+            <div class="collector-card"><span class="avatar large">DB</span><div><strong id="sidebarCollectorName">David Brown</strong><p>Verified Collector</p></div></div>
+            <nav class="side-menu" aria-label="Collector navigation">
+                <a class="menu" href="collector-assigned-pickups.html"><span>Assigned Pickups</span></a>
+                <a class="menu" href="collector-profile.html"><span>Profile Settings</span></a>
+                <a class="menu active" href="collector-history.html"><span>Collection History</span></a>
+                <a class="menu" href="collector-impact.html"><span>Eco Impact</span></a>
+            </nav>
+            <button class="menu logout-menu" type="button" id="btn-logut"><span>Logout</span></button>
+        </aside>
+
+        <main class="content">
+            <section class="page-section">
+                <div class="section-heading">
+                    <span class="eyebrow">Collection History</span>
+                    <h1>Completed pickups</h1>
+                    <p>Verified pickups are listed here in a simple operational table.</p>
+                </div>
+
+                <div class="table-wrap">
+                    <table class="history-table">
+                        <thead>
+                            <tr>
+                                <th>Pickup ID</th>
+                                <th>User / Source</th>
+                                <th>Category</th>
+                                <th>Quantity</th>
+                                <th>Status</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody id="historyList">
+                            <tr>
+                                <td>PR-099</td>
+                                <td>Alex Morgan</td>
+                                <td>Mobile Phone</td>
+                                <td>8 items</td>
+                                <td><span class="status-pill collected">Completed</span></td>
+                                <td>24/03/2025</td>
+                            </tr>
+                            <tr>
+                                <td>PR-097</td>
+                                <td>Nina Rahman</td>
+                                <td>Battery</td>
+                                <td>12 items</td>
+                                <td><span class="status-pill collected">Completed</span></td>
+                                <td>22/03/2025</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="collector.js"></script>
+</body>
+
+</html>

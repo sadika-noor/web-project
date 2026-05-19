@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assigned Pickups | EcoLoop</title>
+    <link rel="stylesheet" href="collector.css">
+</head>
+
+<body>
+    <header class="collector-header">
+        <a href="../index.html" class="brand">
+            <span class="logo-mark"><img src="logo.png" alt="EcoLoop logo"></span>
+            <span class="brand-copy">
+                <span class="brand-name">EcoLoop</span>
+                <span class="brand-tagline">Collector Workflow</span>
+            </span>
+        </a>
+        <div class="collector-profile">
+            <div><strong id="headerCollectorName">David Brown</strong><span>Collector ID: ABC-1234</span></div>
+            <span class="avatar">DB</span>
+        </div>
+    </header>
+
+    <div class="collector-shell">
+        <aside class="sidebar">
+            <div class="collector-card">
+                <span class="avatar large">DB</span>
+                <div><strong id="sidebarCollectorName">David Brown</strong><p>Verified Collector</p></div>
+            </div>
+            <nav class="side-menu" aria-label="Collector navigation">
+                <a class="menu active" href="collector-assigned-pickups.html"><span>Assigned Pickups</span></a>
+                <a class="menu" href="collector-profile.html"><span>Profile Settings</span></a>
+                <a class="menu" href="collector-history.html"><span>Collection History</span></a>
+                <a class="menu" href="collector-impact.html"><span>Eco Impact</span></a>
+            </nav>
+            <button class="menu logout-menu" type="button" id="btn-logut"><span>Logout</span></button>
+        </aside>
+
+        <main class="content">
+            <section class="page-section" id="assignedSection">
+                <div class="section-heading section-heading-row">
+                    <div>
+                        <span class="eyebrow">Assigned Pickups</span>
+                        <h1>Pickup work queue</h1>
+                        <p>Verify assigned e-waste pickups with the user OTP, item condition note, and optional photo record.</p>
+                    </div>
+                    <span class="section-count">3 assigned</span>
+                </div>
+
+                <div class="pickup-list">
+                    <article class="pickup-card" data-request="P-201" data-user="John Doe" data-category="Mobile" data-quantity="8 items" data-otp="12345">
+                        <div class="pickup-main">
+                            <div class="pickup-title-row">
+                                <h2>Pickup ID P-201</h2>
+                                <span class="status-pill">Assigned</span>
+                            </div>
+                            <div class="pickup-meta">
+                                <span><strong>Category</strong>Mobile</span>
+                                <span><strong>Quantity</strong>8 items</span>
+                                <span><strong>Address</strong>Dhaka, Banani</span>
+                            </div>
+                        </div>
+                        <button class="verify-btn" type="button">Verify Pickup</button>
+                    </article>
+
+                    <article class="pickup-card" data-request="P-202" data-user="Nusrat Jahan" data-category="Battery" data-quantity="15 items" data-otp="12345">
+                        <div class="pickup-main">
+                            <div class="pickup-title-row">
+                                <h2>Pickup ID P-202</h2>
+                                <span class="status-pill progress">Pending Verification</span>
+                            </div>
+                            <div class="pickup-meta">
+                                <span><strong>Category</strong>Battery</span>
+                                <span><strong>Quantity</strong>15 items</span>
+                                <span><strong>Address</strong>Dhaka, Dhanmondi</span>
+                            </div>
+                        </div>
+                        <button class="verify-btn" type="button">Verify Pickup</button>
+                    </article>
+
+                    <article class="pickup-card" data-request="P-203" data-user="Arif Hossain" data-category="Laptop" data-quantity="4 items" data-otp="12345">
+                        <div class="pickup-main">
+                            <div class="pickup-title-row">
+                                <h2>Pickup ID P-203</h2>
+                                <span class="status-pill">Assigned</span>
+                            </div>
+                            <div class="pickup-meta">
+                                <span><strong>Category</strong>Laptop</span>
+                                <span><strong>Quantity</strong>4 items</span>
+                                <span><strong>Address</strong>Dhaka, Uttara</span>
+                            </div>
+                        </div>
+                        <button class="verify-btn" type="button">Verify Pickup</button>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="toast" id="toast">Pickup verified successfully.</div>
+
+    <div class="modal hidden" id="otpModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-box">
+            <button class="close-btn" type="button" id="closeModal" aria-label="Close OTP verification">x</button>
+            <span class="eyebrow">OTP Verification</span>
+            <h2 id="modalTitle">Verify Pickup</h2>
+            <p>Enter the demo OTP, describe item condition, and attach a photo record if available.</p>
+
+            <label for="otpInput">Pickup OTP</label>
+            <input type="text" id="otpInput" maxlength="5" inputmode="numeric" placeholder="Demo OTP: 12345">
+            <small class="otp-hint" id="otpHint">Demo OTP: 12345</small>
+
+            <label for="conditionInput">Describe item condition</label>
+            <textarea id="conditionInput" placeholder="Example: Screen cracked, battery intact, charger included"></textarea>
+
+            <label for="photoInput">Upload item photo</label>
+            <div class="upload-box">
+                <input type="file" id="photoInput" accept="image/*">
+                <span>Frontend demo only. No file will be uploaded.</span>
+            </div>
+
+            <button class="confirm-btn" type="button" id="confirmOtp">Verify</button>
+        </div>
+    </div>
+
+    <script src="collector.js"></script>
+</body>
+
+</html>

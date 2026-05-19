@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Received Items | EcoLoop</title>
+    <link rel="stylesheet" href="sll.css">
+</head>
+
+<body class="center-dashboard">
+    <header class="center-header">
+        <a href="../index.html" class="brand"><span class="brand-mark"><span class="material-icons-outlined">recycling</span></span><span class="brand-copy"><span class="brand-name">EcoLoop</span><span class="brand-tagline">Recycling Center</span></span></a>
+        <div class="center-chip"><div><strong>GreenTech Recycling</strong><span>Center ID: RC-102</span></div></div>
+    </header>
+
+    <div class="center-shell">
+        <aside class="center-sidebar">
+            <div class="center-card"><span class="center-avatar">GT</span><div><strong>GreenTech Recycling</strong><p>Certified Processing Center</p></div></div>
+            <nav class="center-menu" aria-label="Recycling center navigation">
+                <a class="center-menu-item" href="center-overview.html"><span class="material-icons-outlined">dashboard</span>Overview</a>
+                <a class="center-menu-item" href="center-incoming.html"><span class="material-icons-outlined">move_to_inbox</span>Incoming Pickups</a>
+                <a class="center-menu-item active" href="center-received.html"><span class="material-icons-outlined">inventory_2</span>Received Items</a>
+                <a class="center-menu-item" href="center-certificates.html"><span class="material-icons-outlined">workspace_premium</span>Certificates</a>
+                <a class="center-menu-item" href="center-impact.html"><span class="material-icons-outlined">eco</span>Eco Impact</a>
+                <a class="center-menu-item" href="center-profile.html"><span class="material-icons-outlined">business</span>Profile</a>
+            </nav>
+            <button class="center-menu-item logout-menu" type="button" id="btn-logut"><span class="material-icons-outlined">logout</span>Logout</button>
+        </aside>
+
+        <main class="center-content">
+            <section class="center-section">
+                <div class="center-heading">
+                    <span class="eyebrow dark">Received Items</span>
+                    <h1>Classify center inventory</h1>
+                    <p>Review item details and assign each received group to the correct handling category.</p>
+                </div>
+
+                <div class="table-wrap">
+                    <table class="center-table">
+                        <thead>
+                            <tr>
+                                <th>Item ID</th>
+                                <th>Pickup ID</th>
+                                <th>Category</th>
+                                <th>Quantity</th>
+                                <th>Received Date</th>
+                                <th>Classification</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr data-item-id="ITEM-201">
+                                <td>ITEM-201</td>
+                                <td>R-501</td>
+                                <td>Mobile Phones</td>
+                                <td>20 items</td>
+                                <td>18/03/2026</td>
+                                <td>
+                                    <select class="classification-select">
+                                        <option>Reusable</option>
+                                        <option selected>Repairable</option>
+                                        <option>Recyclable</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <tr data-item-id="ITEM-202">
+                                <td>ITEM-202</td>
+                                <td>R-502</td>
+                                <td>Mixed Electronics</td>
+                                <td>12 items</td>
+                                <td>19/03/2026</td>
+                                <td>
+                                    <select class="classification-select">
+                                        <option>Reusable</option>
+                                        <option>Repairable</option>
+                                        <option selected>Recyclable</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <tr data-item-id="ITEM-203">
+                                <td>ITEM-203</td>
+                                <td>R-503</td>
+                                <td>Batteries</td>
+                                <td>30 items</td>
+                                <td>Pending</td>
+                                <td>
+                                    <select class="classification-select">
+                                        <option selected>Reusable</option>
+                                        <option>Repairable</option>
+                                        <option>Recyclable</option>
+                                    </select>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="center-toast" id="centerToast">Classification saved.</div>
+    <script src="r_center.js"></script>
+</body>
+
+</html>

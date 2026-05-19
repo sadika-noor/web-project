@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Become a Collector | EcoLoop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="user.css">
+</head>
+
+<body>
+    <header class="dashboard-header"><div class="header-left"><button class="menu-toggle" type="button" aria-label="Toggle dashboard menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button><a href="../index.html" class="brand"><span class="logo-mark"><i class="fa-solid fa-recycle"></i></span><span class="brand-copy"><span class="brand-name">EcoLoop</span><span class="brand-tagline">Giving electronics a second life</span></span></a><div class="dashboard-title"><span>User Dashboard</span><h1>Become a Collector</h1></div></div><div class="header-right"><div class="points-pill"><i class="fa-solid fa-award"></i><span>320 EcoPoints</span></div><div class="profile-chip"><span class="avatar">JD</span><div><strong>John Doe</strong><small>Silver Recycler</small></div></div></div></header>
+    <div class="dashboard-shell">
+        <aside class="sidebar" id="sidebar"><div class="sidebar-profile"><span class="profile-avatar">JD</span><div><strong>John Doe</strong><p>Silver Recycler</p></div></div><nav class="side-menu" aria-label="Dashboard navigation"><a class="menu-item" href="user.html"><i class="fa-solid fa-gauge-high"></i><span>Overview</span></a><a class="menu-item" href="profile.html"><i class="fa-solid fa-user-gear"></i><span>Profile Settings</span></a><a class="menu-item" href="pickup.html"><i class="fa-solid fa-plus"></i><span>New Pickup Request</span></a><a class="menu-item" href="requests.html"><i class="fa-solid fa-list-check"></i><span>My Requests</span></a><a class="menu-item" href="rewards.html"><i class="fa-solid fa-gift"></i><span>Redeem Points</span></a><a class="menu-item" href="history.html"><i class="fa-solid fa-clock-rotate-left"></i><span>Recycling History</span></a><a class="menu-item active" href="collector-request.html"><i class="fa-solid fa-truck-fast"></i><span>Become a Collector</span></a><a class="menu-item" href="awareness-tips.html"><i class="fa-solid fa-seedling"></i><span>Awareness Tips</span></a></nav><button class="menu-item logout-menu" type="button" id="btn-logut"><i class="fa-solid fa-arrow-right-from-bracket"></i><span>Logout</span></button></aside>
+        <main class="content">
+            <section class="page-card">
+                <span class="eyebrow">Collector Access</span>
+                <h2>Apply to become a collector.</h2>
+                <p>Submit your collection details for admin review before collector access is activated.</p>
+                <div class="form-grid">
+                    <div class="form-field"><label>Vehicle Type</label><select id="collectorVehicle"><option>Bike</option><option>Car</option><option>Van</option></select></div>
+                    <div class="form-field"><label>Service Area</label><input id="collectorArea" type="text" value="Eco City"></div>
+                    <div class="form-field full"><label>Why do you want collector access?</label><textarea id="collectorReason">I want to help collect e-waste responsibly in my community.</textarea></div>
+                </div>
+                <div class="form-actions">
+                    <button class="small-btn" id="submitCollectorRequest" type="button"><i class="fa-solid fa-paper-plane"></i>Submit Request</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <div class="user-toast" id="userToast"></div>
+    <script src="user.js"></script>
+</body>
+
+</html>

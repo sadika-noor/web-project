@@ -194,6 +194,7 @@ let collectors = [
 
   {
     name: "Rahim Ahmed",
+    email: "rahim@ecoloop.com",
     phone: "+8801712345678",
     vehicle: "Pickup Van",
     area: "Dhaka North",
@@ -202,6 +203,7 @@ let collectors = [
 
   {
     name: "Karim Hasan",
+    email: "karim@ecoloop.com",
     phone: "+8801811122233",
     vehicle: "Truck",
     area: "Chittagong",
@@ -210,6 +212,7 @@ let collectors = [
 
   {
     name: "Sakib Khan",
+    email: "sakib@ecoloop.com",
     phone: "+8801912345678",
     vehicle: "Mini Truck",
     area: "Khulna",
@@ -280,6 +283,16 @@ function showCollectors() {
 function approveCollector(index) {
 
   collectors[index].status = "Approved";
+
+  let users = JSON.parse(localStorage.getItem("ecoloopUsers")) || [];
+  let matchedUser = users.find(function (user) {
+    return user.email === collectors[index].email;
+  });
+
+  if (matchedUser) {
+    matchedUser.role = "collector";
+    localStorage.setItem("ecoloopUsers", JSON.stringify(users));
+  }
 
   showCollectors();
 }
